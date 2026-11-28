@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — a turkey escape game</title>
+<style>
+  body { margin: 0; background: #1b1208; color: #f6e8d4; font: 16px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 18px 14px 26px; }
+  h1 { margin: 4px 0 2px; font-size: 1.7rem; }
+  p.sub { margin: 0 0 12px; color: #cbb693; }
+  canvas { display: block; width: 100%; height: auto; border-radius: 12px; border: 2px solid #4a2f14; background: #87b7d9; }
+  .keys { color: #cbb693; font-size: 0.9rem; margin-top: 10px; }
+  kbd { background: #2c1c0c; border: 1px solid #6b4423; border-radius: 5px; padding: 0 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Gobble Run</h1>
+  <p class="sub">You are the turkey. The farmer wants you on the table. Run 1,000 m to the forest and live.</p>
+  <canvas id="game" width="960" height="540" aria-label="Gobble Run game canvas"></canvas>
+  <p class="keys"><kbd>Space</kbd>/<kbd>W</kbd>/click — jump &nbsp;·&nbsp; <kbd>S</kbd>/<kbd>↓</kbd> — duck under knives &nbsp;·&nbsp; <kbd>P</kbd> — pause &nbsp;·&nbsp; <kbd>R</kbd> — restart</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
